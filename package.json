@@ -4,7 +4,7 @@
         "@tailwindcss/cli": "^4.2.4"
     },
     "dependencies": {
-        "daisyui": "^5.5.19",
+        "daisyui": "^5.7.0",
         "tailwindcss": "^4.2.4"
     }
 }
